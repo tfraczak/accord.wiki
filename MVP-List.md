@@ -12,7 +12,6 @@
 ### 3. Servers (1.5 days)
 * Users can create, join, or leave servers.
 * Server owners can delete servers.
-* Server owners can pass ownership of a server.
 * User can set their own custom handles on each server.
 ### 4. Channels within Servers & Server Admins (1.5 days)
 * Server will have many channels.
