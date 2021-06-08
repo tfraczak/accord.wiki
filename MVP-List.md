@@ -31,18 +31,16 @@
 ***
 
 ### BONUS FEATURES
-* Users can add/remove friends and block other users.
-* Mention other users in a message.
-* Mentioned messages get listed/rendered to the user's inbox.
-* Mentioned messages trigger notifications on server buttons and channels with the message highlighted in chat.
-* Mutual friends and servers listed on friend's profile.
-* Additional server roles.
-* Add private channels and view restrictions based on roles.
-* GIFs and emojis in messages.
-* Search bars in user's profile, and each server.
-* ![#00ff00](https://via.placeholder.com/15/#00ff00/000000?text=+) Users can invite other users to a server via a link.
-* Voice chat.
-
-<h6><em>*All bonus items in bold have been implemented</em></h6>
+🔴 Users can add/remove friends and block other users.
+🔴 Mention other users in a message.
+🔴 Mentioned messages get listed/rendered to the user's inbox.
+🔴 Mentioned messages trigger notifications on server buttons and channels with the message highlighted in chat.
+🔴 Mutual friends and servers listed on friend's profile.
+🔴 Additional server roles.
+🔴 Add private channels and view restrictions based on roles.
+🔴 GIFs and emojis in messages.
+🔴 Search bars in user's profile, and each server.
+🟢 Users can invite other users to a server via a link.
+🔴 Voice chat.
 
 ---
