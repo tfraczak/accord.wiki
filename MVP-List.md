@@ -41,7 +41,7 @@
 🔴 Add private channels and view restrictions based on roles.  
 🔴 GIFs and emojis in messages.  
 🔴 Search bars in user's profile, and each server.  
-🟢 Users can invite other users to a server via a ULR token link.  
+🟢 Users can invite other users to a server via a URL token either as the standalone token or in the URL path.  
 🔴 Voice chat.  
 
 ---
