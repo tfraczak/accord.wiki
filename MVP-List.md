@@ -40,7 +40,7 @@
 * Add private channels and view restrictions based on roles.
 * GIFs and emojis in messages.
 * Search bars in user's profile, and each server.
-* **Users can invite other users to a server via a link.**
+* ![#00ff00](https://via.placeholder.com/15/#00ff00/000000?text=+) Users can invite other users to a server via a link.
 * Voice chat.
 
 <h6><em>*All bonus items in bold have been implemented</em></h6>
