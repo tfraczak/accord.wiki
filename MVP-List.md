@@ -31,7 +31,7 @@
 ***
 
 ### BONUS FEATURES
-<ul style="list-style: none;">
+<ul style="list-style-type: none;">
 <li>🔴 Users can add/remove friends and block other users.</li>
 <li>🔴 Mention other users in a message.</li>
 <li>🔴 Mentioned messages get listed/rendered to the user's inbox.</li>
