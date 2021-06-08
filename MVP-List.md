@@ -43,5 +43,6 @@
 * **Users can invite other users to a server via a link.**
 * Voice chat.
 
-*All bonus items in bold have been implemented*
+<h6>*All bonus items in bold have been implemented*</h6>
+
 ---
